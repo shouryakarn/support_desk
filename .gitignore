@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Day 3: local vector database (rebuilt from knowledge_base/ with: python rag.py)
+chroma_db/
+
+# Day 4: local SQLite files (e.g. from quick experiments); MySQL data lives in the MySQL server
+*.db
+*.sqlite3
+
+# Day 5: LangGraph checkpoint database (conversation memory; may contain customer messages)
+checkpoints.db
+checkpoints.db-*

@@ -1,0 +1,33 @@
+pydantic==2.14.4
+python-dotenv==1.2.4
+
+# LangChain (Gemini chat model, prompt templates, messages, tools, structured output)
+langchain-core==1.9.7
+langchain-google-genai==4.6.1
+# google-genai is the SDK used underneath langchain-google-genai (also used to read its error codes)
+google-genai==3.12.0
+# LangGraph (the agent graph) + its SQLite checkpointer (persistent conversation memory)
+langgraph==1.3.6
+langgraph-checkpoint-sqlite==3.2.0
+
+# RAG (local vector database + local embedding model via ONNX Runtime, no PyTorch)
+chromadb==1.5.9
+# tokenizers 1.x removed an API that ChromaDB's built-in embedding model needs
+tokenizers==0.23.3
+
+# REST API (FastAPI + Uvicorn server; python-multipart for the OAuth2 login form)
+fastapi==0.169.0
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+email-validator==2.4.0
+# MySQL (SQLAlchemy ORM, PyMySQL driver, Alembic migrations;
+# cryptography is needed by PyMySQL for MySQL 8's default caching_sha2_password login)
+sqlalchemy==2.1.10
+pymysql==1.2.4
+cryptography==51.0.1
+alembic==1.20.1
+# authentication (JWT tokens + Argon2 password hashing)
+pyjwt==2.15.1
+argon2-cffi==25.1.0
+# used by FastAPI's TestClient in the automated tests
+httpx==0.29.0
